@@ -1,0 +1,9 @@
+# OS/editor noise
+.DS_Store
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Local JMeter runtime output
+/jmeter.log
